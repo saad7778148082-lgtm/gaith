@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "174409724389",
+    "project_id": "gaith-282b5",
+    "storage_bucket": "gaith-282b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174409724389:android:34e25bf70664af86fbff0c",
+        "android_client_info": {
+          "package_name": "com.example.gaith"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0wScfBps78bC2ffXgJcrrtSjeAp4z06E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
